@@ -8,7 +8,7 @@ Clone the repository and enter the project folder:
 
 ```bash
 git clone https://github.com/nifizo/pdfconvert.git
-cd pdfconverter
+cd pdfconvert
 ```
 
 Create and activate a virtual environment:
